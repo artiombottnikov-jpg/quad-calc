@@ -1,0 +1,20 @@
+import cmath
+quit=("no")
+while quit == "no":
+    print("ax^2+bx+c")
+    a=float(input("a="))
+    b=float(input("b="))
+    c=float(input("c="))
+    discrimination=b**2 - 4*a*c
+    x1=((-b+cmath.sqrt(discrimination))/(2*a))
+    x2=((-b-cmath.sqrt(discrimination))/(2*a))
+    if x1.imag==0:
+        print("x1 =",x1.real)
+    else:
+        print("x1 =", x1.imag)
+    if x2.imag==0:
+        print("x2 =",x2.real)
+    else:
+        print("x2 =", x2.imag)
+    quit=input("do you want to quit? ")
+    if quit == "yes" "yeah" "y":break
